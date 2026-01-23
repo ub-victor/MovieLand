@@ -87,7 +87,7 @@ The application uses the OMDB API (OMDb - The Open Movie Database) for movie dat
 The project uses ESLint for code linting with React-specific rules. To check code quality:
 
 ```bash
-npm run lint
+npm run dev
 ```
 
 ### Performance
