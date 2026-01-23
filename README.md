@@ -128,4 +128,4 @@ This project is open source and available under the MIT License.
 
 ---
 
-For more information or support, please open an issue or contact the developer directly.
+For more information or support, please open an issue or contact me directly.
