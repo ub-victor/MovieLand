@@ -229,3 +229,29 @@ h1 {
     margin: 1rem;
   }
 }
+
+/* Footer Styles */
+.footer {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid #343739;
+  width: 100%;
+  text-align: center;
+  color: #a1a1a1;
+  font-family: var(--font-raleway);
+  font-size: 0.9rem;
+  font-weight: 300;
+}
+
+.footer p {
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+
+@media screen and (max-width: 600px) {
+  .footer {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    font-size: 0.85rem;
+  }
+}
